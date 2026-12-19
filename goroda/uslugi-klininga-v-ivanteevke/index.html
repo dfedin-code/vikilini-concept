@@ -20,8 +20,8 @@
 <meta name="theme-color" content="#f7f7f7" />
 <link rel="icon" href="/vikilini-concept/assets/logo-vikilini-xbt6cPCO.png" type="image/png" />
 <script>(function(){var r=document.documentElement;r.classList.add("js");if(!r.classList.contains("flight-page")||r.dataset.scene==="none")return;var p=null;try{p=localStorage.getItem("vikilini:animation")}catch(e){}if(p==="off"||(p!=="on"&&matchMedia("(prefers-reduced-motion: reduce)").matches))return;var h=document.getElementById("vk-scene-hints");if(h&&h.content)document.head.appendChild(h.content);if((function(u,w,h,d){return /Chrome-Lighthouse|moto g power \(2022\)|Page ?Speed|GTmetrix|PTST/i.test(u)||u.indexOf("Macintosh; Intel Mac OS X 10_15_7")>=0&&w===1350&&h===940&&d===1})(navigator.userAgent,innerWidth,innerHeight,devicePixelRatio)){r.dataset.loader="off";return}var w=window,i={releaseAt:-1e9,wheelAt:-1e9,wheelDy:0,keys:[],touching:false},timer=0,events=[],b={input:i,reason:"",claim:clean,release:release};w.flightBootstrap=b;r.classList.add("is-preloading");function listen(t,f){w.addEventListener(t,f,{capture:true,passive:false});events.push([t,f])}function clean(){clearTimeout(timer);events.forEach(function(a){w.removeEventListener(a[0],a[1],true)});events=[]}function release(reason){i.releaseAt=performance.now();if(reason){b.reason=reason;r.dataset.flightBoot=reason}clean();r.classList.remove("is-preloading","preload-leaving","preload-owned","is-loading3d");var el=document.querySelector("[data-preloader]"),m=document.getElementById("main");if(el&&m&&el.contains(document.activeElement)){if(!m.hasAttribute("tabindex"))m.tabIndex=-1;m.focus({preventScroll:true})}}function nav(k){return ["ArrowDown","ArrowUp","PageDown","PageUp"," ","Home","End"].includes(k)}listen("wheel",function(e){if(e.ctrlKey)return;if(e.deltaY){i.wheelAt=performance.now();i.wheelDy=e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?w.innerHeight:1)}e.preventDefault()});listen("keydown",function(e){if(e.altKey||e.ctrlKey||e.metaKey||!nav(e.key))return;if(e.key===" "&&e.target.closest&&e.target.closest("button,a[href]"))return;if(!i.keys.includes(e.key))i.keys.push(e.key);e.preventDefault()});listen("keyup",function(e){i.keys=i.keys.filter(function(k){return k!==e.key})});listen("touchstart",function(e){i.touching=e.touches.length>0});listen("touchmove",function(e){if(e.touches.length===1)e.preventDefault()});listen("touchend",function(e){i.touching=e.touches.length>0});listen("touchcancel",function(){i.touching=false});listen("focusin",function(e){var el=document.querySelector("[data-preloader]"),s=el&&el.querySelector("[data-skip]");if(s&&!el.contains(e.target))s.focus({preventScroll:true})});listen("click",function(e){if(e.target.closest&&e.target.closest("[data-skip]"))release("skipped")});timer=setTimeout(function(){release("bootstrap-timeout")},8000)})();</script>
-<script type="module" crossorigin src="/vikilini-concept/js/main-Chwxscqq.js"></script>
-<link rel="stylesheet" crossorigin href="/vikilini-concept/assets/main-DO3cX8Wh.css">
+<script type="module" crossorigin src="/vikilini-concept/js/main-oAJF3L8W.js"></script>
+<link rel="stylesheet" crossorigin href="/vikilini-concept/assets/main-mMloOWn6.css">
 </head>
 <body data-page-type="city" data-migrated-from="https://vikilini.ru/goroda/uslugi-klininga-v-ivanteevke/">
 <a class="skip-link" href="#main">К содержимому</a>
@@ -40,8 +40,8 @@
           <li><a href="/vikilini-concept/frontend/prototype/index.html#faq">Вопросы и&nbsp;ответы</a></li>
           <li><a href="/vikilini-concept/frontend/prototype/index.html#contacts">Контакты</a></li>
         </ul>
-        <a class="btn btn--sm" href="/vikilini-concept/frontend/prototype/index.html#request">Запросить расчёт</a>
       </nav>
+      <a class="btn btn--sm" href="#request">Оставить заявку</a>
     </header>
 <main id="main" class="page page--city">
 <div class="page__inner">
@@ -171,63 +171,68 @@
 
 
 </article>
-<aside class="page__aside"><nav class="side-nav" aria-labelledby="side-h"><p class="side-nav__title" id="side-h"><a href="/vikilini-concept/goroda/">Города</a></p><ul class="link-list"><li><a href="/vikilini-concept/goroda/uslugi-klininga-v-drezne/">Услуги клининга в Дрезне</a></li><li><a href="/vikilini-concept/goroda/uslugi-klininga-v-dubne/">Услуги клининга в Дубне</a></li><li><a href="/vikilini-concept/goroda/uslugi-klininga-v-egorevske/">Услуги клининга в Егорьевске</a></li><li><a href="/vikilini-concept/goroda/uslugi-klininga-v-zhukovskom/">Услуги клининга в Жуковском</a></li><li><a href="/vikilini-concept/goroda/uslugi-klininga-v-zarajske/">Услуги клининга в Зарайске</a></li><li><a href="/vikilini-concept/goroda/uslugi-klininga-v-zvenigorode/">Услуги клининга в Звенигороде</a></li><li><span aria-current="page">Услуги клининга в Ивантеевке</span></li><li><a href="/vikilini-concept/goroda/uslugi-klininga-v-istre/">Услуги клининга в Истре</a></li><li><a href="/vikilini-concept/goroda/uslugi-klininga-v-kashire/">Услуги клининга в Кашире</a></li></ul><p class="side-nav__all"><a class="link-quiet" href="/vikilini-concept/goroda/">Все&nbsp;24&nbsp;— Работа по области</a></p></nav><div class="cta-card"><p class="cta-card__title">Запросить расчёт</p><p>Форма заявки&nbsp;— внизу страницы.</p><a class="btn" href="#request">Запросить расчёт</a></div></aside>
+<aside class="page__aside"><nav class="side-nav" aria-labelledby="side-h"><p class="side-nav__title" id="side-h"><a href="/vikilini-concept/goroda/">Города</a></p><ul class="link-list"><li><a href="/vikilini-concept/goroda/uslugi-klininga-v-drezne/">Услуги клининга в Дрезне</a></li><li><a href="/vikilini-concept/goroda/uslugi-klininga-v-dubne/">Услуги клининга в Дубне</a></li><li><a href="/vikilini-concept/goroda/uslugi-klininga-v-egorevske/">Услуги клининга в Егорьевске</a></li><li><a href="/vikilini-concept/goroda/uslugi-klininga-v-zhukovskom/">Услуги клининга в Жуковском</a></li><li><a href="/vikilini-concept/goroda/uslugi-klininga-v-zarajske/">Услуги клининга в Зарайске</a></li><li><a href="/vikilini-concept/goroda/uslugi-klininga-v-zvenigorode/">Услуги клининга в Звенигороде</a></li><li><span aria-current="page">Услуги клининга в Ивантеевке</span></li><li><a href="/vikilini-concept/goroda/uslugi-klininga-v-istre/">Услуги клининга в Истре</a></li><li><a href="/vikilini-concept/goroda/uslugi-klininga-v-kashire/">Услуги клининга в Кашире</a></li></ul><p class="side-nav__all"><a class="link-quiet" href="/vikilini-concept/goroda/">Все&nbsp;24&nbsp;— Работа по области</a></p></nav><div class="cta-card"><p>Для заявки достаточно указать номер телефона.</p><a class="btn" href="#request">Оставить заявку</a></div></aside>
 </div>
 </div>
 <section class="request" id="request" aria-labelledby="h-request">
         <div class="request__inner">
           <h2 id="h-request">Запрос расчёта</h2>
-          <p class="request__lead">Заполните то, что известно сейчас: остальное уточним при обсуждении.</p>
+          <p class="request__lead">Для заявки достаточно телефона. Площадь и&nbsp;график уборки можно обсудить при звонке.</p>
 
           <!-- method=dialog: without JS the browser does nothing (no data in the URL, no fake success). -->
           <form class="form" method="dialog" novalidate data-demo-form>
+            <div class="field">
+              <label for="f-phone">Телефон</label>
+              <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" aria-describedby="e-phone" required />
+              <p class="field__error" id="e-phone" aria-live="polite"></p>
+            </div>
             <div class="field">
               <label for="f-name">Имя <span class="opt">(по&nbsp;желанию)</span></label>
               <input id="f-name" name="name" type="text" autocomplete="name" maxlength="80" aria-describedby="e-name" />
               <p class="field__error" id="e-name" aria-live="polite"></p>
             </div>
-            <div class="field">
-              <label for="f-phone">Телефон</label>
-              <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" aria-describedby="h-phone e-phone" required />
-              <p class="field__hint" id="h-phone">Можно вставить из&nbsp;буфера в&nbsp;любом формате</p>
-              <p class="field__error" id="e-phone" aria-live="polite"></p>
-            </div>
-            <div class="field">
-              <label for="f-type">Тип объекта</label>
-              <select id="f-type" name="type" aria-describedby="e-type">
-                <option value="">Выберите</option>
-                <option>Офис</option>
-                <option>Торговое помещение</option>
-                <option>Склад или производство</option>
-                <option>Другое</option>
-              </select>
-              <p class="field__error" id="e-type" aria-live="polite"></p>
-            </div>
-            <div class="field">
-              <label for="f-area">Площадь, м² <span class="opt">(по&nbsp;желанию)</span></label>
-              <input id="f-area" name="area" type="text" inputmode="decimal" autocomplete="off" aria-describedby="e-area" />
-              <p class="field__error" id="e-area" aria-live="polite"></p>
-            </div>
-            <div class="field field--wide">
-              <label for="f-freq">Периодичность</label>
-              <select id="f-freq" name="frequency" aria-describedby="e-freq">
-                <option value="">Выберите</option>
-                <option>Регулярно</option>
-                <option>Разово</option>
-                <option>Пока не определились</option>
-              </select>
-              <p class="field__error" id="e-freq" aria-live="polite"></p>
-            </div>
-            <div class="field field--wide">
-              <label for="f-comment">Комментарий <span class="opt">(по&nbsp;желанию)</span></label>
-              <textarea id="f-comment" name="comment" maxlength="1000" aria-describedby="e-comment"></textarea>
-              <p class="field__error" id="e-comment" aria-live="polite"></p>
-            </div>
+            <details class="form__details" open>
+              <summary>Детали уборки</summary>
+              <div class="form__extra">
+                <div class="field">
+                  <label for="f-type">Тип объекта</label>
+                  <select id="f-type" name="type" aria-describedby="e-type">
+                    <option value="">Выберите</option>
+                    <option>Офис</option>
+                    <option>Торговое помещение</option>
+                    <option>Склад или производство</option>
+                    <option>Другое</option>
+                  </select>
+                  <p class="field__error" id="e-type" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                  <label for="f-area">Площадь, м² <span class="opt">(по&nbsp;желанию)</span></label>
+                  <input id="f-area" name="area" type="text" inputmode="decimal" autocomplete="off" aria-describedby="e-area" />
+                  <p class="field__error" id="e-area" aria-live="polite"></p>
+                </div>
+                <div class="field field--wide">
+                  <label for="f-freq">Периодичность</label>
+                  <select id="f-freq" name="frequency" aria-describedby="e-freq">
+                    <option value="">Выберите</option>
+                    <option>Регулярно</option>
+                    <option>Разово</option>
+                    <option>Пока не определились</option>
+                  </select>
+                  <p class="field__error" id="e-freq" aria-live="polite"></p>
+                </div>
+                <div class="field field--wide">
+                  <label for="f-comment">Комментарий <span class="opt">(по&nbsp;желанию)</span></label>
+                  <textarea id="f-comment" name="comment" maxlength="1000" aria-describedby="e-comment"></textarea>
+                  <p class="field__error" id="e-comment" aria-live="polite"></p>
+                </div>
+              </div>
+            </details>
             <div class="form__actions">
-              <button class="btn" type="submit">Запросить расчёт</button>
+              <button class="btn" type="submit">Оставить заявку</button>
               <p class="form__status" role="status" aria-live="polite" data-form-status></p>
             </div>
           </form>
+          <p class="request__contact"><a class="link-quiet" href="#office-contacts">Телефон и&nbsp;почта отдела продаж</a></p>
         </div>
       </section>
 </main>
@@ -277,7 +282,7 @@
             <li><a href="/vikilini-concept/vakansii/">Вакансии</a></li>
           </ul>
         </nav>
-        <div class="site-footer__col site-footer__contacts" data-source="current-site-2026-10-17">
+        <div class="site-footer__col site-footer__contacts" id="office-contacts" data-source="current-site-2026-10-17">
           <p class="site-footer__title">Контакты</p>
           <dl>
             <div><dt>Офис продаж</dt><dd><a href="tel:+74957966857">+7 (495) 796-68-57</a></dd></div>

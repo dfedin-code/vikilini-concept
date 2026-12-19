@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="56" viewBox="0 0 448 56" fill="none" stroke="#143c74" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Office -->
+  <path d="M5 30h46v5H5zM9 35v14m38-14v14M14 30V10h28v20M14 24h28M24 24v6m8-6v6"/>
+  <path stroke="#a07a38" d="M19 15h13m-13 4h6M34 40h8v4h-8z"/>
+  <!-- Interiors -->
+  <g transform="translate(56)">
+    <path d="m6 17 22-11 22 11v22L28 50 6 39zM28 6v22L6 39m22-11 22 11"/>
+    <path stroke="#a07a38" d="m34 15 10 5v10l-10-5zM12 36V23l9-4v12"/>
+  </g>
+  <!-- Buildings -->
+  <g transform="translate(112)">
+    <path d="M5 48h46M9 48V14L32 6v42M32 17l15 5v26M15 20l10-3m-10 10 10-3m-10 10 10-3"/>
+    <path stroke="#a07a38" d="M17 48v-8l7-1v9m15-20h2m-2 6h2m-2 6h2"/>
+  </g>
+  <!-- Grounds -->
+  <g transform="translate(168)">
+    <path d="M5 48h46M19 48V25m0 12C-6 35 9 7 19 7s25 28 0 30Zm20 11V31m-6 9c18 6 21-16 7-22"/>
+    <path stroke="#a07a38" d="m13 24 6 5 6-7m8 26-4-5m14 5 4-5"/>
+  </g>
+  <!-- Glass -->
+  <g transform="translate(224)">
+    <path d="M31 8H8v38h39V25M8 36h39M25 8v28M5 46h46M14 20l5-5m12 13 5-5"/>
+    <path d="M41 4q0 10 10 10-10 0-10 10 0-10-10-10 10 0 10-10Z" fill="#dcbc84" stroke="#a07a38"/>
+  </g>
+  <!-- Floor -->
+  <g transform="translate(280)">
+    <path d="m5 38 22-11 24 11-22 12zM17 32l23 12m-23 0 22-12"/>
+    <path d="m11 27 17-9 5 3-17 9zM22 21 41 5" stroke="#a07a38" fill="#dcbc84"/>
+  </g>
+  <!-- Additional work -->
+  <g transform="translate(336)">
+    <path d="M9 27h38l-4 20H13zM5 27v-5h46v5M22 22V10h12v12M14 22l-3-7 6-2 3 9m18 0 2-12h6l-2 12"/>
+    <path stroke="#a07a38" d="M28 32v10m-5-5h10M21 10V6h14v4"/>
+  </g>
+  <!-- Upholstery -->
+  <g transform="translate(392)">
+    <path d="M10 26V15q0-5 5-5h26q5 0 5 5v11M16 33V30a5.5 5.5 0 0 0-11 0v9q0 4 5 4h36q5 0 5-4v-9a5.5 5.5 0 0 0-11 0v3H16ZM11 43v5m34-5v5M28 10v23"/>
+    <path stroke="#a07a38" d="m16 21 5-4m13 4 5-4M13 38h30"/>
+  </g>
+</svg>
